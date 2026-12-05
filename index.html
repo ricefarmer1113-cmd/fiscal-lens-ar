@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="icon" href="data:," />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plain-English summaries of Arkansas General Assembly bills.">
+  <title>FiscalLens AR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" aria-label="FiscalLens AR home">
+        <span class="brand-mark">AR</span>
+        <span>FiscalLens</span>
+      </a>
+      <div class="session-label">AR 96th GA · 2027</div>
+      <div class="topbar-actions">
+        <button id="newsletter-trigger" class="newsletter-trigger" type="button">Sunday Brief</button>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+          <span class="theme-sun" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="newsletter" id="newsletter" aria-label="Newsletter signup" hidden>
+    <div>
+      <span class="eyebrow">The Sunday Brief</span>
+      <h2>The five bills worth knowing, in one concise read.</h2>
+    </div>
+    <form id="newsletter-form" class="newsletter-form">
+      <label class="sr-only" for="email">Email address</label>
+      <input id="email" type="email" placeholder="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <section class="control-bar" aria-label="Bill controls">
+    <div class="control-inner">
+      <label class="search-wrap" for="search">
+        <span class="search-label">Search</span>
+        <input id="search" type="search" placeholder="Bill, title, or keyword" autocomplete="off">
+        <button id="clear-search" class="clear-search" type="button" aria-label="Clear search">×</button>
+        <kbd>/</kbd>
+      </label>
+      <div id="category-filters" class="pills" aria-label="Topic filters"></div>
+      <div class="select-cluster">
+        <select id="status-filter" aria-label="Filter by status"><option value="All">Status: All</option></select>
+        <select id="sort-filter" aria-label="Sort bills">
+          <option value="newest">Newest action</option>
+          <option value="bill">Bill number</option>
+        </select>
+        <select id="calculator-filter" aria-label="Filter bills">
+          <option value="All">All bills</option>
+          <option value="Calculator">Has calculator</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="ledger-heading" aria-label="Bill index">
+      <div>
+        <p class="section-kicker">Legislative index</p>
+        <h1>Arkansas bills</h1>
+      </div>
+      <p id="results-count" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <div id="bill-grid" class="bill-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <h2>No bills found</h2>
+        <p>Try another search or clear the filters.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="bill-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close bill details">×</button>
+      <article id="modal-content"></article>
+    </div>
+  </dialog>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
