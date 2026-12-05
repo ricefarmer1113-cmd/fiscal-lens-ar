@@ -4,7 +4,7 @@
   <link rel="icon" href="data:," />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Plain-English summaries of Arkansas General Assembly bills.">
+  <meta name="description" content="Plain-English summaries and fiscal calculators for 2027 Arkansas General Assembly bills.">
   <title>FiscalLens AR</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,7 +55,7 @@
           <option value="newest">Newest action</option>
           <option value="bill">Bill number</option>
         </select>
-        <select id="calculator-filter" aria-label="Filter bills">
+        <select id="calculator-filter" aria-label="Filter by calculator">
           <option value="All">All bills</option>
           <option value="Calculator">Has calculator</option>
         </select>
@@ -63,7 +63,7 @@
     </div>
   </section>
 
-  <main>
+  <main id="main-content">
     <section class="ledger-heading" aria-label="Bill index">
       <div>
         <p class="section-kicker">Legislative index</p>
@@ -72,7 +72,7 @@
       <p id="results-count" aria-live="polite"></p>
     </section>
 
-    <section>
+    <section aria-label="Bills list">
       <div id="bill-grid" class="bill-grid"></div>
       <div id="empty-state" class="empty-state" hidden>
         <h2>No bills found</h2>
@@ -87,13 +87,14 @@
       <article id="modal-content"></article>
     </div>
   </dialog>
+
   <footer class="site-footer">
     <p>
-     Legislative data provided by 
-     <a href="https://legiscan.com/" target="_blank" rel="noopener noreferrer">LegiScan</a> 
-     under 
-     <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
-     Summaries and calculators are for informational purposes only.
+      Legislative data provided by
+      <a href="https://legiscan.com/" target="_blank" rel="noopener noreferrer">LegiScan</a>
+      under
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+      Summaries and calculators are for informational purposes only.
     </p>
   </footer>
 
