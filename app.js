@@ -1,6 +1,7 @@
 const categories = ["All", "Taxes & Economy", "Education", "Healthcare", "Tech & Energy", "Business & Law"];
 
 let bills = [];
+let visibleBills = [];
 let activeCategory = "All";
 
 const grid = document.querySelector("#bill-grid");
@@ -22,6 +23,12 @@ async function loadBills() {
     bills = await response.json();
     buildFilters();
     renderBills();
+
+    const requestedBill = new URLSearchParams(window.location.search).get("bill");
+    if (requestedBill) {
+      const match = bills.find((b) => b.bill_id.toLowerCase() === requestedBill.toLowerCase());
+      if (match) openBill(match);
+    }
   } catch (error) {
     grid.innerHTML = "";
     emptyState.hidden = false;
@@ -50,7 +57,7 @@ function buildFilters() {
     categoryFilters.appendChild(button);
   });
 
-  const statuses = [...new Set(bills.map((bill) => bill.status))].sort();
+  const statuses = [...new Set(bills.map((bill) => bill.status).filter(Boolean))].sort();
   statusFilter.innerHTML = '<option value="All">All statuses</option>';
   statuses.forEach((status) => {
     const option = document.createElement("option");
@@ -64,31 +71,38 @@ function renderBills() {
   const query = searchInput.value.trim().toLowerCase();
   const status = statusFilter.value;
   const calculator = calculatorFilter.value;
-  const filtered = bills.filter((bill) => {
+
+  visibleBills = bills.filter((bill) => {
     const matchesCategory = activeCategory === "All" || bill.category === activeCategory;
     const matchesStatus = status === "All" || bill.status === status;
     const matchesCalculator = calculator === "All" || Boolean(bill.calculator_id);
-    const haystack = `${bill.bill_id} ${bill.title} ${bill.what_it_does}`.toLowerCase();
+    const sponsorsText = Array.isArray(bill.sponsors) ? bill.sponsors.join(" ") : "";
+    const haystack = `${bill.bill_id} ${bill.title} ${bill.what_it_does} ${sponsorsText}`.toLowerCase();
     return matchesCategory && matchesStatus && matchesCalculator && haystack.includes(query);
   });
 
-  filtered.sort((a, b) => sortFilter.value === "bill"
+  visibleBills.sort((a, b) => sortFilter.value === "bill"
     ? a.bill_id.localeCompare(b.bill_id, undefined, { numeric: true })
-    : b.last_action_date.localeCompare(a.last_action_date));
+    : (b.last_action_date || "").localeCompare(a.last_action_date || ""));
 
   grid.innerHTML = "";
-  emptyState.hidden = filtered.length !== 0;
-  resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? "bill" : "bills"} found`;
+  emptyState.hidden = visibleBills.length !== 0;
+  resultsCount.textContent = `${visibleBills.length} ${visibleBills.length === 1 ? "bill" : "bills"} found`;
 
-  filtered.forEach((bill) => grid.appendChild(createBillCard(bill)));
+  visibleBills.forEach((bill) => grid.appendChild(createBillCard(bill)));
+}
+
+function formatDate(isoDate) {
+  if (!isoDate) return "Pending";
+  const parsed = new Date(`${isoDate}T12:00:00`);
+  if (Number.isNaN(parsed.getTime())) return isoDate;
+  return new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" }).format(parsed);
 }
 
 function createBillCard(bill) {
   const card = document.createElement("article");
   card.className = "bill-card";
-
-  const date = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" })
-    .format(new Date(`${bill.last_action_date}T12:00:00`));
+  const date = formatDate(bill.last_action_date);
 
   card.innerHTML = `
     <button class="card-button" type="button" aria-label="Open details for ${escapeHtml(bill.bill_id)}: ${escapeHtml(bill.title)}">
@@ -100,8 +114,8 @@ function createBillCard(bill) {
       <h2>${escapeHtml(bill.title)}</h2>
       <p class="preview">${escapeHtml(bill.what_it_does)}</p>
       <div class="card-footer">
-        <span>Updated ${date}</span>
-        <span>${escapeHtml(bill.fiscal_note)}</span>
+        <span>Updated ${escapeHtml(date)}</span>
+        <span>${escapeHtml(bill.fiscal_note || "No fiscal note filed")}</span>
         <span>View details →</span>
       </div>
     </button>`;
@@ -111,6 +125,10 @@ function createBillCard(bill) {
 }
 
 function openBill(bill) {
+  const sponsorsList = Array.isArray(bill.sponsors) && bill.sponsors.length > 0
+    ? bill.sponsors.map(escapeHtml).join(", ")
+    : "None listed";
+
   modalContent.className = "modal-content";
   modalContent.innerHTML = `
     <header class="modal-header">
@@ -123,14 +141,14 @@ function openBill(bill) {
     </header>
     <div class="detail-grid">
       ${detailSection("What It Does", bill.what_it_does)}
-      ${detailSection("Fiscal Note", bill.fiscal_note)}
+      ${detailSection("Fiscal Note", bill.fiscal_note || "No fiscal note filed")}
       <div class="support-critics">
         ${detailSection("Supporters Argue", bill.supporters_argue)}
         ${detailSection("Critics Argue", bill.critics_argue)}
       </div>
     </div>
     <div class="detail-footer">
-      <p><strong>Sponsors:</strong> ${bill.sponsors.map(escapeHtml).join(", ")}</p>
+      <p><strong>Sponsors:</strong> ${sponsorsList}</p>
       <a href="${escapeAttribute(bill.official_url)}" target="_blank" rel="noopener noreferrer">Official legislature text ↗</a>
     </div>
     ${bill.calculator_id ? '<section class="detail-grid"><h3>Interactive Calculator</h3><div id="calculator-mount"></div></section>' : ""}
@@ -139,23 +157,28 @@ function openBill(bill) {
       <button id="next-bill" type="button">Next bill →</button>
     </nav>`;
 
-  modal.showModal();
+  if (!modal.open) modal.showModal();
   document.body.style.overflow = "hidden";
+
+  const url = new URL(window.location);
+  url.searchParams.set("bill", bill.bill_id);
+  window.history.replaceState({}, "", url);
 
   if (bill.calculator_id) {
     renderCalculator(bill.calculator_id, modalContent.querySelector("#calculator-mount"));
   }
 
-  const index = bills.findIndex((item) => item.bill_id === bill.bill_id);
+  const navList = visibleBills.length > 0 ? visibleBills : bills;
+  const index = navList.findIndex((item) => item.bill_id === bill.bill_id);
   const previousButton = modalContent.querySelector("#previous-bill");
   const nextButton = modalContent.querySelector("#next-bill");
   previousButton.disabled = index <= 0;
-  nextButton.disabled = index >= bills.length - 1;
+  nextButton.disabled = index === -1 || index >= navList.length - 1;
   previousButton.addEventListener("click", () => {
-    if (index > 0) openBill(bills[index - 1]);
+    if (index > 0) openBill(navList[index - 1]);
   });
   nextButton.addEventListener("click", () => {
-    if (index < bills.length - 1) openBill(bills[index + 1]);
+    if (index >= 0 && index < navList.length - 1) openBill(navList[index + 1]);
   });
 }
 
@@ -164,15 +187,18 @@ function detailSection(title, text) {
 }
 
 function closeModal() {
-  modal.close();
+  if (modal.open) modal.close();
   document.body.style.overflow = "";
+  const url = new URL(window.location);
+  url.searchParams.delete("bill");
+  window.history.replaceState({}, "", url);
 }
 
 document.querySelector("#modal-close").addEventListener("click", closeModal);
 modal.addEventListener("click", (event) => {
   if (event.target === modal) closeModal();
 });
-modal.addEventListener("close", () => { document.body.style.overflow = ""; });
+modal.addEventListener("close", closeModal);
 
 searchInput.addEventListener("input", () => {
   clearSearch.classList.toggle("visible", searchInput.value.length > 0);
@@ -214,20 +240,22 @@ themeToggle.addEventListener("click", () => {
 
 const newsletterTrigger = document.querySelector("#newsletter-trigger");
 const newsletter = document.querySelector("#newsletter");
-newsletterTrigger.addEventListener("click", () => {
-  newsletter.hidden = false;
-  newsletter.classList.toggle("open");
-  if (newsletter.classList.contains("open")) newsletter.querySelector("input").focus();
-});
+if (newsletterTrigger && newsletter) {
+  newsletterTrigger.addEventListener("click", () => {
+    newsletter.hidden = false;
+    newsletter.classList.toggle("open");
+    if (newsletter.classList.contains("open")) newsletter.querySelector("input").focus();
+  });
 
-document.querySelector("#newsletter-form").addEventListener("submit", (event) => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  const button = form.querySelector("button");
-  button.textContent = "You're subscribed";
-  button.disabled = true;
-  form.querySelector("input").disabled = true;
-});
+  document.querySelector("#newsletter-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const button = form.querySelector("button");
+    button.textContent = "Coming soon";
+    button.disabled = true;
+    form.querySelector("input").disabled = true;
+  });
+}
 
 function renderCalculator(calculatorId, mountElement) {
   if (!mountElement) return;
@@ -250,7 +278,7 @@ function renderCalculator(calculatorId, mountElement) {
           <div class="output-box">Annual change<strong id="annual-change">$8,320.00</strong></div>
         </div>
         <div class="output-box" style="margin-top:8px">Estimated employer payroll tax impact (7.65%)<strong id="payroll-impact">$636.48</strong></div>
-        <p class="disclaimer">Educational estimate only: assumes the proposed $15.00 hourly floor applies to the entire modeled period and 52 work weeks per year. It does not account for taxes, benefits, overtime, tips, or employer-specific rules.</p>
+        <p class="disclaimer">Educational estimate only: compares your current wage against a $15.00/hr floor across 52 weeks. Excludes taxes, tips, overtime, and exemptions.</p>
       </section>`;
 
     const wageInput = mountElement.querySelector("#current-wage");
@@ -278,35 +306,41 @@ function renderCalculator(calculatorId, mountElement) {
       <section class="calculator">
         <h3>State Income Tax Change Estimator</h3>
         <div class="calc-field">
-          <label for="taxable-income">Annual taxable income</label>
-          <input id="taxable-income" type="number" min="20000" max="250000" step="1000" value="75000">
+          <label for="taxable-income">Annual taxable income ($)</label>
+          <input id="taxable-income" type="number" min="0" max="1000000" step="1000" value="75000">
         </div>
         <div class="calc-field">
           <label for="filing-status">Filing status</label>
           <select id="filing-status"><option>Single</option><option>Married Filing Jointly</option></select>
         </div>
         <div class="calc-output" aria-live="polite">
-          <div class="output-box">Estimated current tax<strong id="current-tax">$—</strong></div>
-          <div class="output-box">Estimated proposed tax<strong id="proposed-tax">$—</strong></div>
+          <div class="output-box">Current top-rate tax (3.9%)<strong id="current-tax">$—</strong></div>
+          <div class="output-box">Proposed tax (3.4%)<strong id="proposed-tax">$—</strong></div>
           <div class="output-box">Estimated annual savings<strong id="tax-savings">$—</strong></div>
         </div>
-        <p class="disclaimer">Educational model only: applies illustrative 4.4% current and 3.9% proposed rates, with a $2,340 single / $4,680 joint standard deduction. Actual Arkansas law and credits may differ.</p>
+        <p class="disclaimer">Educational model only: compares Arkansas's current 3.9% top rate against an illustrative 3.4% proposal, factoring in a $2,340 single / $4,680 joint standard deduction.</p>
       </section>`;
 
     const incomeInput = mountElement.querySelector("#taxable-income");
     const statusInput = mountElement.querySelector("#filing-status");
     const update = () => {
-      let income = Number(incomeInput.value);
-      income = Math.max(20000, Math.min(250000, income || 20000));
+      const raw = Number(incomeInput.value);
+      const income = Number.isFinite(raw) ? Math.max(0, Math.min(2000000, raw)) : 0;
       const deduction = statusInput.value === "Single" ? 2340 : 4680;
       const taxable = Math.max(0, income - deduction);
-      const currentTax = taxable * 0.044;
-      const proposedTax = taxable * 0.039;
+      const currentTax = taxable * 0.039;
+      const proposedTax = taxable * 0.034;
       mountElement.querySelector("#current-tax").textContent = money(currentTax);
       mountElement.querySelector("#proposed-tax").textContent = money(proposedTax);
       mountElement.querySelector("#tax-savings").textContent = money(currentTax - proposedTax);
     };
     incomeInput.addEventListener("input", update);
+    incomeInput.addEventListener("blur", () => {
+      if (!incomeInput.value || Number(incomeInput.value) < 0) {
+        incomeInput.value = "0";
+        update();
+      }
+    });
     statusInput.addEventListener("change", update);
     update();
   }
