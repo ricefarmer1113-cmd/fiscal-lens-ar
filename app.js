@@ -221,6 +221,22 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && modal.open) closeModal();
 });
 
+document.addEventListener("keydown", (event) => {
+  if (
+    event.key === "/" &&
+    !event.ctrlKey &&
+    !event.metaKey &&
+    !event.altKey &&
+    !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName) &&
+    !modal.open
+  ) {
+    event.preventDefault();
+    event.stopPropagation();
+    searchInput.focus();
+  }
+  if (event.key === "Escape" && modal.open) closeModal();
+});
+
 const savedTheme = localStorage.getItem("fiscalscan-theme");
 if (savedTheme === "dark") document.body.dataset.theme = "dark";
 const themeToggle = document.querySelector("#theme-toggle");
