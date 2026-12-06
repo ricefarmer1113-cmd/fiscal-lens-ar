@@ -1,18 +1,19 @@
 :root {
   color-scheme: light;
-  --page: #F7F5F0;
+  --page: #F7F4EF;
   --surface: #FFFFFF;
-  --surface-soft: #EFECE6;
-  --surface-tint: #E6F0F2;
-  --ink: #182026;
-  --muted: #5B6770;
-  --accent: #1B4D5C;
-  --accent-strong: #1F5E5B;
-  --accent-hover: #153D49;
-  --line: #DDE1DF;
-  --line-strong: #C8D0CE;
-  --success-tint: #E7F1EB;
-  --shadow: 0 18px 48px rgba(24, 32, 38, .14);
+  --surface-soft: #EFEAE2;
+  --surface-tint: #F7E9E8;
+  --ink: #181516;
+  --muted: #5C5456;
+  --accent: #BF0A30;
+  --accent-strong: #A5092A;
+  --accent-hover: #8F0825;
+  --accent-foreground: #FFFFFF;
+  --line: #E3DDD6;
+  --line-strong: #D1C6BF;
+  --success-tint: #EEEAE4;
+  --shadow: 0 18px 48px rgba(24, 21, 22, .14);
   --content-width: 1200px;
   --ease-flow: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -41,19 +42,20 @@ body {
 
 body[data-theme="dark"] {
   color-scheme: dark;
-  --page: #111518;
-  --surface: #181E23;
-  --surface-soft: #20282D;
-  --surface-tint: #1D3034;
-  --ink: #EEF2F5;
-  --muted: #9AA6B2;
-  --accent: #69B3B0;
-  --accent-strong: #81C5BE;
-  --accent-hover: #8DD0C8;
-  --line: #2A343A;
-  --line-strong: #3A474D;
-  --success-tint: #20342D;
-  --shadow: 0 22px 56px rgba(0, 0, 0, .42);
+  --page: #171310;
+  --surface: #211B18;
+  --surface-soft: #2C2420;
+  --surface-tint: #392326;
+  --ink: #F2ECE7;
+  --muted: #B5A9A2;
+  --accent: #E27678;
+  --accent-strong: #E27678;
+  --accent-hover: #EB8989;
+  --accent-foreground: #FFFFFF;
+  --line: #3B312B;
+  --line-strong: #55473E;
+  --success-tint: #2B2D25;
+  --shadow: 0 22px 56px rgba(0, 0, 0, .46);
 }
 
 button,
@@ -75,8 +77,15 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent);
-  outline-offset: 3px;
+  outline: 2px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible),
+input:focus:not(:focus-visible),
+select:focus:not(:focus-visible) {
+  outline: none;
+  box-shadow: none;
 }
 
 a {
@@ -119,7 +128,7 @@ a {
   place-items: center;
   border-radius: 12px;
   background: var(--accent);
-  color: var(--surface);
+  color: var(--accent-foreground);
   font-family: "Inter", sans-serif;
   font-size: .68rem;
   font-weight: 700;
@@ -241,7 +250,7 @@ a {
   border-radius: 12px;
   padding: 0 16px;
   background: var(--accent);
-  color: var(--surface);
+  color: var(--accent-foreground);
   font-size: .84rem;
   font-weight: 650;
   transition: background-color .2s var(--ease-flow);
@@ -400,6 +409,11 @@ a {
   font-size: .75rem;
 }
 
+.select-cluster select option {
+  background: var(--surface);
+  color: var(--ink);
+}
+
 main {
   width: min(var(--content-width), calc(100% - 48px));
   margin: 0 auto 72px;
@@ -529,7 +543,7 @@ main {
 .preview {
   display: -webkit-box;
   max-width: 66ch;
-  margin: 0;
+  margin: 0 0 12px;
   overflow: hidden;
   color: var(--muted);
   font-size: .83rem;
@@ -540,14 +554,23 @@ main {
 }
 
 .card-footer {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  display: flex;
+  flex-direction: column;
   gap: 5px;
   margin-top: auto;
-  padding-top: 16px;
+  padding-top: 14px;
   color: var(--muted);
   font-size: .7rem;
   line-height: 1.45;
+}
+
+.card-footer::before {
+  width: 52px;
+  height: 1px;
+  align-self: center;
+  margin-bottom: 5px;
+  background: var(--line-strong);
+  content: "";
 }
 
 .card-footer span {
@@ -592,7 +615,7 @@ main {
 }
 
 .modal[open] {
-  animation: modal-arrive .24s var(--ease-flow) both;
+  animation: modal-arrive .3s var(--ease-flow) both;
 }
 
 .modal::backdrop {
@@ -909,12 +932,12 @@ main {
 @keyframes modal-arrive {
   from {
     opacity: 0;
-    transform: translateY(10px) scale(.99);
+    transform: translateX(28px);
   }
 
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateX(0);
   }
 }
 
