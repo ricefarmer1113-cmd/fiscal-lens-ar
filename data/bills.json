@@ -1,92 +1,385 @@
 [
   {
+    "bill_id": "HB1004",
+    "title": "To Amend The Law Regarding The Rights Of Property Owners' Associations And Homeowners' Associations In Relation To The Sale Of Tax-delinquent Land.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Paul Childress"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill amends existing laws concerning the rights of property owners' associations and homeowners' associations regarding the sale of tax-delinquent land. It modifies the legal processes and notice requirements associated with how these associations may interact with tax-delinquent properties within their jurisdictions.",
+    "supporters_argue": "Proponents may argue that the legislation helps communities protect property values and maintain neighborhood standards by giving associations better mechanisms to address abandoned or tax-delinquent lots. Clearer legal rights can streamline the process for associations to resolve outstanding dues and property maintenance issues.",
+    "critics_argue": "Opponents or cautious observers might contend that altering the rights concerning tax-delinquent land sales could complicate proceedings for local tax authorities or previous property owners. Concerns may also exist regarding potential impacts on the rights of other bidders or entities participating in tax-delinquent land sales.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1004&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "e548fafee03d22a3fee267c957e8e197"
+  },
+  {
+    "bill_id": "HB1005",
+    "title": "To Amend The Definition Of \"mentally Incapacitated\" As It Relates To Sexual Offenses.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Ashley Hudson"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill amends the definition of 'mentally incapacitated' as it relates to sexual offenses in the state code. It updates the legal terminology and criteria used to determine a person's ability to legally consent.",
+    "supporters_argue": "Proponents generally argue that updating legal definitions helps clarify criminal statutes and provides better protection for vulnerable individuals. Such changes are often intended to ensure that the law accurately reflects modern understanding of consent and mental capacity.",
+    "critics_argue": "Potential concerns might involve whether the revised definition is sufficiently precise to avoid ambiguity in criminal prosecutions. Critics or legal analysts sometimes debate whether changes to statutory definitions could unintentionally complicate existing case law.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1005&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "c939b088a76a7bc4dc05e1addf929527"
+  },
+  {
+    "bill_id": "HB1006",
+    "title": "To Create The Jacksyn Act; To Establish Youth Firework Protection Measures In This State; To Increase The Age To Purchase Fireworks; And To Require Adult Supervision Of Minors Using Fireworks.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Lincoln Barnett"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This legislation creates The Jacksyn Act to establish youth firework protection measures in the state. It increases the minimum age to purchase fireworks and requires adult supervision for minors using them.",
+    "supporters_argue": "Proponents may argue that raising the purchase age and mandating adult supervision will enhance public safety and reduce accidental injuries among minors.",
+    "critics_argue": "Opponents might contend that the restrictions impose unnecessary regulations on personal freedom and retail businesses.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1006&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "a7713e128f8294c306660523458cec38"
+  },
+  {
+    "bill_id": "HB1007",
+    "title": "To Create The Jacksyn Act; To Establish Youth Firework Protection Measures In This State; To Increase The Age To Purchase Fireworks; And To Require Adult Accompaniment For Certain Purchases Of Fireworks.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Lincoln Barnett"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "The bill creates The Jacksyn Act to establish youth firework protection measures in Arkansas. It increases the minimum age to purchase fireworks and requires adult accompaniment for certain firework purchases.",
+    "supporters_argue": "Proponents may argue that raising the purchase age and requiring adult supervision helps prevent injuries and promotes safety among minors handling fireworks.",
+    "critics_argue": "Opponents might contend that the restrictions place an undue burden on young adults or consumers, and could potentially impact sales for seasonal fireworks businesses.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1007&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "4e5a34840662439bb7d6b56abe6a253f"
+  },
+  {
     "bill_id": "HB1008",
-    "title": "Arkansas Minimum Wage Adjustment Act",
+    "title": "To Amend The Minimum Wage Act Of The State Of Arkansas; To Create The Uplift Act; And To Raise The Minimum Wage Resulting From Initiated Act 5 Of 2018.",
     "category": "Taxes & Economy",
-    "status": "Prefiled",
-    "sponsors": ["Rep. Ava Thompson"],
-    "last_action_date": "2026-11-18",
-    "what_it_does": "Raises Arkansas's minimum wage in staged increments beginning in 2027. The proposal establishes a higher hourly floor and requires future adjustments based on a published economic index.",
-    "supporters_argue": "Supporters say a higher floor would increase take-home pay and help workers keep pace with living costs.",
-    "critics_argue": "Critics warn that higher labor costs could reduce hiring or raise prices for small businesses and consumers.",
-    "fiscal_note": "Estimated state cost of $1.2 million for higher wages in state-supported positions; net private-sector impact not included.",
-    "official_url": "https://arkleg.state.ar.us/",
+    "status": "Introduced",
+    "sponsors": [
+      "Lincoln Barnett"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill amends the Minimum Wage Act of the State of Arkansas and creates the Uplift Act. It aims to raise the minimum wage established by Initiated Act 5 of 2018.",
+    "supporters_argue": "Proponents of raising the minimum wage typically argue that it helps low-income workers keep pace with the rising cost of living and stimulates local economic activity.",
+    "critics_argue": "Opponents often contend that higher mandatory wages can increase operational costs for businesses, potentially leading to reduced hiring or higher prices for consumers.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1008&chamber=House&ddBienniumSession=2027%2F2027R",
     "calculator_id": "min_wage_calc",
-    "change_hash": "mock-hb1008-v1"
+    "change_hash": "2241201392dd59f4f15a3c916bb09ecd"
+  },
+  {
+    "bill_id": "HB1009",
+    "title": "To Create The Step Up Act; And To Raise The Minimum Wage Resulting From Initiated Act 5 Of 2018.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Lincoln Barnett"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill creates the Step Up Act. It establishes provisions to raise the minimum wage established by Initiated Act 5 of 2018.",
+    "supporters_argue": "Supporters often argue that raising the minimum wage helps lift low-income workers out of poverty and keeps pace with the cost of living.",
+    "critics_argue": "Critics frequently argue that higher minimum wages can increase labor costs for businesses and potentially lead to reduced hiring or higher consumer prices.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1009&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "99a3fa18f91a24303aca6715096b157d"
+  },
+  {
+    "bill_id": "HB1010",
+    "title": "To Create The Just Wage Act; To Amend The Law Resulting From Initiated Act 5 Of 2018; And To Repeal The Authorization To Pay Below Minimum Wage For Certain Employees And Employers.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Lincoln Barnett"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill creates the Just Wage Act and amends the law resulting from Initiated Act 5 of 2018. It repeals the authorization to pay below the minimum wage for certain employees and employers.",
+    "supporters_argue": "Proponents argue that eliminating subminimum wage exemptions ensures fair compensation and a basic standard of living for all workers, including individuals with disabilities.",
+    "critics_argue": "Opponents may contend that removing subminimum wage provisions could reduce employment opportunities for vulnerable workers if employers cannot absorb the increased labor costs.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1010&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "d08e33e425dd1affa344d4b01d6486c5"
+  },
+  {
+    "bill_id": "HB1011",
+    "title": "To Create The Athletics, Activities, And Competitive Equity Reform Of 2027 Act.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "Brit McKenzie"
+    ],
+    "last_action_date": "2026-11-30",
+    "what_it_does": "The bill creates the Athletics, Activities, And Competitive Equity Reform Of 2027 Act. Specific rules and regulatory mechanisms for school athletics and activities are established under this legislation.",
+    "supporters_argue": "Proponents generally argue that such reforms promote fairness and competitive balance in school athletic and extracurricular programs. They contend that clear guidelines are necessary to ensure equitable opportunities for all participants.",
+    "critics_argue": "Opponents often raise concerns regarding the potential administrative burden of implementing new sports and activity mandates. Some argue that legislative intervention in school athletics may restrict local institutional flexibility.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1011&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "51cd739aa10a68bad0c9e91968f58a1f"
+  },
+  {
+    "bill_id": "HB1012",
+    "title": "To Create The Volunteer Healthcare Services Act.",
+    "category": "Healthcare",
+    "status": "Introduced",
+    "sponsors": [
+      "Zack Gramlich"
+    ],
+    "last_action_date": "2026-11-30",
+    "what_it_does": "The bill creates the Volunteer Healthcare Services Act. Specific details regarding the scope of volunteer services and provider protections are set forth within the legislation.",
+    "supporters_argue": "Proponents generally argue that legislation of this type encourages medical professionals to provide charitable care to underserved populations. It may also help reduce barriers for volunteers by addressing liability concerns.",
+    "critics_argue": "Potential concerns might involve ensuring appropriate standards of care for patients receiving volunteer services. Critics or cautious observers sometimes debate the specific legal liabilities and regulatory oversight associated with volunteer medical programs.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1012&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "b09b0d979e6cb2a898e4e1f7b4c308ca"
+  },
+  {
+    "bill_id": "HB1013",
+    "title": "To Amend The Arkansas Brighter Future Fund Plan Act; And To Adopt Changes In Federal Law Concerning Certain Tax-deferred Tuition Savings Programs.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "David Ray"
+    ],
+    "last_action_date": "2026-11-30",
+    "what_it_does": "This bill amends the Arkansas Brighter Future Fund Plan Act. It adopts recent changes in federal law concerning certain tax-deferred tuition savings programs.",
+    "supporters_argue": "Proponents suggest that aligning state laws with federal guidelines helps keep college savings programs consistent and modern. This alignment can simplify administration and enhance benefits for participating families.",
+    "critics_argue": "Potential concerns may involve tracking federal legislative changes and ensuring that adjustments to state tuition plans do not create unintended compliance challenges. Critics generally monitor how state-specific incentives interact with updated federal provisions.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1013&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "006b1d4e4af5a5e7f1d7a5a268b5252a"
   },
   {
     "bill_id": "HB1014",
-    "title": "Middle Class Income Tax Rate Reduction",
+    "title": "To Create The Inflation Reduction Act Of 2027.",
     "category": "Taxes & Economy",
-    "status": "In Committee",
-    "sponsors": ["Rep. Marcus Lee", "Sen. Dana Price"],
-    "last_action_date": "2026-11-21",
-    "what_it_does": "Adjusts selected Arkansas individual income tax brackets for taxable income above $20,000. The bill provides a lower marginal rate while leaving standard deductions unchanged.",
-    "supporters_argue": "Proponents argue that lower rates would retain more income with families and encourage entrepreneurship.",
-    "critics_argue": "Opponents argue that the revenue reduction may limit funding for public services and may disproportionately benefit higher earners.",
-    "fiscal_note": "Estimated annual state revenue reduction of $48 million, with implementation beginning in tax year 2027.",
-    "official_url": "https://arkleg.state.ar.us/",
-    "calculator_id": "income_tax_calc",
-    "change_hash": "mock-hb1014-v1"
-  },
-  {
-    "bill_id": "HB1022",
-    "title": "Student Broadband Access Grant Program",
-    "category": "Education",
-    "status": "Prefiled",
-    "sponsors": ["Rep. Nia Brooks"],
-    "last_action_date": "2026-11-25",
-    "what_it_does": "Creates grants for Arkansas school districts to provide broadband access and loaner devices to students who lack reliable connectivity. Districts may use grants for hotspots, equipment, or off-campus network support.",
-    "supporters_argue": "Supporters say dependable connectivity can improve access to coursework, applications, and remote learning resources.",
-    "critics_argue": "Critics question whether recurring device, support, and connectivity costs will exceed the proposed grant allocation.",
-    "fiscal_note": "Estimated first-year appropriation of $9.5 million and recurring annual administration cost of $750,000.",
-    "official_url": "https://arkleg.state.ar.us/",
-    "calculator_id": null,
-    "change_hash": "mock-hb1022-v1"
-  },
-  {
-    "bill_id": "SB1017",
-    "title": "Telehealth Prescription Continuity Act",
-    "category": "Healthcare",
-    "status": "In Committee",
-    "sponsors": ["Sen. Helen Ortiz", "Rep. Jordan Ward"],
-    "last_action_date": "2026-11-27",
-    "what_it_does": "Allows approved Arkansas telehealth providers to conduct follow-up prescription renewals when continuity-of-care requirements are met. The bill requires identity verification and access to emergency services information.",
-    "supporters_argue": "Advocates argue that continuity telehealth visits can reduce travel barriers and missed treatments in rural communities.",
-    "critics_argue": "Critics raise concerns about ensuring adequate examination standards and preventing improper controlled-substance prescribing.",
+    "status": "Introduced",
+    "sponsors": [
+      "David Ray"
+    ],
+    "last_action_date": "2026-12-01",
+    "what_it_does": "The bill establishes the Inflation Reduction Act of 2027 in the State of Arkansas. Specific regulatory mechanisms and statutory changes are not detailed in the provided excerpt.",
+    "supporters_argue": "Proponents generally argue that such legislation can address economic pressures and cost-of-living concerns. Further specific support arguments are not detailed in the text.",
+    "critics_argue": "Opponents often debate the efficacy of state-level economic interventions in addressing broader inflation trends. Further specific objections are not detailed in the text.",
     "fiscal_note": "No fiscal note filed",
-    "official_url": "https://arkleg.state.ar.us/",
-    "calculator_id": null,
-    "change_hash": "mock-sb1017-v1"
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1014&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": "income_tax_calc",
+    "change_hash": "34b1a1dba5e7e61c0292a8985d3977ff"
   },
   {
-    "bill_id": "HB1031",
-    "title": "Rural Data Center Infrastructure Credits",
-    "category": "Tech & Energy",
-    "status": "Prefiled",
-    "sponsors": ["Rep. Caleb Morris"],
-    "last_action_date": "2026-11-29",
-    "what_it_does": "Offers temporary sales and income tax credits to qualifying data centers that locate in designated rural Arkansas counties. Projects must meet capital investment, employment, and local utility coordination thresholds.",
-    "supporters_argue": "Supporters contend that qualifying projects could create construction jobs, expand infrastructure, and diversify rural tax bases.",
-    "critics_argue": "Critics warn of foregone tax revenue and possible strain on local water and electric systems.",
-    "fiscal_note": "Estimated revenue reduction of $15 million over five years, plus potential indirect state revenue of $3 million.",
-    "official_url": "https://arkleg.state.ar.us/",
-    "calculator_id": null,
-    "change_hash": "mock-hb1031-v1"
-  },
-  {
-    "bill_id": "SB1024",
-    "title": "Small Business Prompt Payment Requirements",
+    "bill_id": "HB1015",
+    "title": "To Amend The Law Concerning Voter Registration Lists; And To Provide Copies Of Death Certificates To The Secretary Of State And The County Clerk.",
     "category": "Business & Law",
-    "status": "Passed House",
-    "sponsors": ["Sen. Priya Shah"],
-    "last_action_date": "2026-12-02",
-    "what_it_does": "Requires state agencies and public contractors to pay qualifying small-business invoices within 30 days or provide a written reason for delay. The bill creates an administrative complaint process without authorizing private damages.",
-    "supporters_argue": "Supporters say predictable payment terms would improve cash flow and reduce the cost of working with state and local government.",
-    "critics_argue": "Critics caution that standardized deadlines could create administrative burdens where invoices require additional verification.",
-    "fiscal_note": "Estimated one-time agency implementation cost of $650,000 and recurring cost of $220,000 annually.",
-    "official_url": "https://arkleg.state.ar.us/",
+    "status": "Introduced",
+    "sponsors": [
+      "Stetson Painter"
+    ],
+    "last_action_date": "2026-12-04",
+    "what_it_does": "This bill amends the law concerning voter registration lists. It provides copies of death certificates to the Secretary of State and the county clerk.",
+    "supporters_argue": "Proponents may argue that sharing death certificates helps maintain accurate voter rolls by ensuring deceased individuals are promptly removed. This can enhance the integrity of elections and reduce administrative burdens.",
+    "critics_argue": "Opponents or privacy advocates might raise concerns regarding the handling and privacy of sensitive personal records. Additionally, questions could be raised about potential bureaucratic delays or errors in processing these records.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1015&chamber=House&ddBienniumSession=2027%2F2027R",
     "calculator_id": null,
-    "change_hash": "mock-sb1024-v1"
+    "change_hash": "be841c85cba000c384d640fc349e18ae"
+  },
+  {
+    "bill_id": "SB10",
+    "title": "To Direct The Sale Of The Franklin County Property Purchased By The State For The Future Site Of A Correctional Facility.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Bryan King"
+    ],
+    "last_action_date": "2026-12-01",
+    "what_it_does": "This bill directs the sale of the Franklin County property that was previously purchased by the state to serve as the future site of a correctional facility. It mandates the disposition of the state-owned land according to specified legislative instructions.",
+    "supporters_argue": "Proponents may argue that selling the unused property allows the state to recover funds previously spent on a site that is no longer needed for a correctional facility. It also removes the burden of maintaining state-owned land that has no current public use.",
+    "critics_argue": "Opponents or cautious observers might question whether the state will recoup its initial investment through the sale or if retaining the land could prove useful for future infrastructure needs. Concerns could also be raised regarding the timing and process of the property disposition.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb10&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "74416f9737495898c16d04e5a1a94105"
+  },
+  {
+    "bill_id": "SB11",
+    "title": "To Create The Data Centers Pay Their Way Act; To Require Computational Load Owners And Operators To Pay The Cost Of Providing Service To A Data Center Facility; And To Prohibit A Utility From Passing On The Costs Of A Data Center.",
+    "category": "Tech & Energy",
+    "status": "Introduced",
+    "sponsors": [
+      "Jim Petty"
+    ],
+    "last_action_date": "2026-12-02",
+    "what_it_does": "The bill creates the Data Centers Pay Their Way Act. It requires computational load owners and operators to pay the cost of providing service to a data center facility and prohibits utilities from passing those costs onto other customers.",
+    "supporters_argue": "Proponents may argue that the legislation protects residential and commercial utility customers from bearing the financial burden of high energy consumption by data centers. Ensuring that facility owners cover their full infrastructure and service costs promotes fairness in utility rate structures.",
+    "critics_argue": "Opponents might argue that strict cost requirements could discourage large technology companies from building data centers within the state. Increased financial obligations for infrastructure could reduce the competitiveness of the local economy in attracting major tech investments.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb11&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "090ffab4f328345186afcef6f0843637"
+  },
+  {
+    "bill_id": "SB2",
+    "title": "To Repeal The Generating Arkansas Jobs Act Of 2025.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Clint Penzo",
+      "Missy Irvin",
+      "Ronald Caldwell",
+      "Jimmy Hickey",
+      "Terry Rice",
+      "Ricky Hill",
+      "Mark Johnson",
+      "Bryan King",
+      "Jamie Scott",
+      "Tara Shephard"
+    ],
+    "last_action_date": "2026-11-16",
+    "what_it_does": "This bill repeals the Generating Arkansas Jobs Act of 2025. It eliminates the existing framework and provisions established under that specific act.",
+    "supporters_argue": "Proponents of repealing economic development acts often argue that doing so can remove government preferences, reduce state expenditures, and create a more level playing field for all businesses.",
+    "critics_argue": "Opponents of such repeals generally contend that eliminating targeted economic acts may reduce the state's competitiveness in attracting major business investments and generating new employment opportunities.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb2&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "d36409ce03ca72c9b66467960e749f2a"
+  },
+  {
+    "bill_id": "SB3",
+    "title": "To Restrict The Future Land Use Of The Franklin County Property Purchased By The State For The Future Site Of A Correctional Facility; And To Execute And Record A Restrictive Covenant To Run With The Land.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Brad Simon"
+    ],
+    "last_action_date": "2026-11-16",
+    "what_it_does": "This bill restricts the future land use of a Franklin County property purchased by the state for a correctional facility site. It mandates the execution and recording of a restrictive covenant that runs with the land.",
+    "supporters_argue": "Proponents may argue that placing a restrictive covenant on the property ensures accountability and clarity regarding how state-owned land is utilized in the future. Such measures can provide stability for surrounding communities by legally binding the designated land use.",
+    "critics_argue": "Opponents or cautious observers might argue that permanent restrictions on land use reduce future flexibility for state property management and economic development. Imposing restrictive covenants could limit future legislators or local officials in adapting the property to changing state needs.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb3&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "d44ebe0c96b962da736247a943f42d03"
+  },
+  {
+    "bill_id": "SB4",
+    "title": "To Create The Foreign Restricted Endowment Integrity Act.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "Dan Sullivan"
+    ],
+    "last_action_date": "2026-11-17",
+    "what_it_does": "The bill creates the Foreign Restricted Endowment Integrity Act. It establishes new regulations or oversight regarding certain foreign endowments.",
+    "supporters_argue": "Proponents generally argue that such measures protect domestic institutions from undue foreign influence and ensure transparency in funding. Supporters may also emphasize national security interests in academic and research settings.",
+    "critics_argue": "Opponents often contend that increased restrictions could deter legitimate international philanthropy and research partnerships. Critics may also raise concerns about administrative burdens and potential impacts on institutional autonomy.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb4&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "81bc3d03097174a95a7d252ba928719e"
+  },
+  {
+    "bill_id": "SB5",
+    "title": "To Amend The Arkansas Children's Educational Freedom Account Program; And To Require A Participating School To Provide Certain Instruction In Social Studies.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "Dan Sullivan"
+    ],
+    "last_action_date": "2026-11-17",
+    "what_it_does": "This bill amends the Arkansas Children's Educational Freedom Account Program. Additionally, it requires participating schools to provide specific instruction in social studies.",
+    "supporters_argue": "Proponents suggest that adding curricular requirements ensures a well-rounded education in private or alternative settings receiving public funds.",
+    "critics_argue": "Opponents may argue that adding mandates infringes upon the autonomy of participating schools and curtails flexibility in designing educational programs.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb5&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "f1f3e0c14055102a0882a51be27e2636"
+  },
+  {
+    "bill_id": "SB6",
+    "title": "To Provide Additional Funding For Counties Using Certain State Tax Revenues; To Create The Bring It Home Fund; And To Declare An Emergency.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Bryan King"
+    ],
+    "last_action_date": "2026-11-17",
+    "what_it_does": "This bill provides additional funding for counties by utilizing certain state tax revenues. It also establishes a new fund designated as the Bring It Home Fund and declares an emergency to enact the measures immediately.",
+    "supporters_argue": "Proponents suggest that channeling state tax revenues to counties helps address local funding needs and supports community development initiatives. Establishing dedicated funds can also ensure a more stable revenue stream for local government operations.",
+    "critics_argue": "Opponents may raise concerns about diverting state tax revenues away from other statewide priorities or general funds. Questions could also be raised regarding the long-term sustainability and oversight of newly created specialized funds.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb6&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "26f191fd613ad3a408975e53c7b7658c"
+  },
+  {
+    "bill_id": "SB7",
+    "title": "To Remove The Application Of Arkansas Constitution, Amendment 33, To The Board Of Trustees Of The University Of Arkansas Or Its Successor; And Amending The Arkansas Constitution Under Arkansas Constitution, Article 5, \u00a7 1.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "Bryan King"
+    ],
+    "last_action_date": "2026-11-19",
+    "what_it_does": "This bill proposes an amendment to the Arkansas Constitution to remove the application of Amendment 33 from the Board of Trustees of the University Of Arkansas or its successor. It proceeds under the authority of Arkansas Constitution, Article 5, Section 1.",
+    "supporters_argue": "Proponents may argue that modifying constitutional provisions regarding university governance allows for better alignment with current state administration and accountability standards.",
+    "critics_argue": "Opponents may contend that altering longstanding constitutional protections for university boards could increase vulnerability to political influence in higher education governance.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb7&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "e98329eb7cf6bc25c15f3911e7d49e10"
+  },
+  {
+    "bill_id": "SB8",
+    "title": "To Provide That Boards Charged With The Management Of Penal Or Correctional Institutions Are Not Covered By Arkansas Constitution, Amendment 33; And Amending The Arkansas Constitution Under Arkansas Constitution, Article 5, \u00a7 1.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Bryan King"
+    ],
+    "last_action_date": "2026-11-19",
+    "what_it_does": "This bill proposes an amendment to the Arkansas Constitution to state that boards charged with the management of penal or correctional institutions are not covered by Amendment 33. It further amends the Arkansas Constitution under Article 5, Section 1.",
+    "supporters_argue": "Proponents may argue that the measure clarifies governance structures for correctional institutions and removes potential ambiguities related to constitutional boards.",
+    "critics_argue": "Opponents might raise concerns regarding changes to constitutional oversight and the management structure of penal institutions.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb8&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "bf39b5b42ba8013f90ac8e9947a9122d"
+  },
+  {
+    "bill_id": "SB9",
+    "title": "To Terminate The Arkansas Health And Opportunity For Me Program; And To Transfer All Beneficiaries In The Arkansas Health And Opportunity For Me Program To The Traditional Arkansas Medicaid Program.",
+    "category": "Healthcare",
+    "status": "Introduced",
+    "sponsors": [
+      "Bryan King"
+    ],
+    "last_action_date": "2026-11-20",
+    "what_it_does": "This bill terminates the Arkansas Health and Opportunity for Me program. It also transfers all current beneficiaries of the program into the traditional Arkansas Medicaid program.",
+    "supporters_argue": "Proponents may argue that consolidating beneficiaries into the traditional Medicaid program streamlines administration and ensures consistent coverage pathways.",
+    "critics_argue": "Opponents may express concern over potential changes to benefit structures or the administrative capacity of the traditional Medicaid program to absorb the transferred population.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=sb9&chamber=Senate&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "79174e430e60c7edbdfb1c7a70898097"
   }
 ]
