@@ -204,6 +204,91 @@
     "change_hash": "be841c85cba000c384d640fc349e18ae"
   },
   {
+    "bill_id": "HB1016",
+    "title": "To Create A Sales And Use Tax Exemption For Sales Of Materials Used To Make Pens And Traps For Feral Hogs.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Deann Vaught"
+    ],
+    "last_action_date": "2026-12-07",
+    "what_it_does": "This bill creates a sales and use tax exemption for materials used to make pens and traps for feral hogs. It applies the tax exemption specifically to the components required for capturing and containing feral hogs.",
+    "supporters_argue": "Proponents may argue that the exemption helps reduce agricultural property damage caused by feral hogs by making trapping materials more affordable. Lowering equipment costs could encourage broader participation in eradication efforts.",
+    "critics_argue": "Opponents may raise concerns about the reduction in state and local sales tax revenue resulting from the exemption. Questions might also arise regarding how to strictly define eligible materials versus general farm supplies.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1016&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "0aa5e728d3517855b266d7a056a1d773"
+  },
+  {
+    "bill_id": "HB1017",
+    "title": "To Mandate Coverage For Cooling Systems Used In Connection With Cancer Chemotherapy Treatment.",
+    "category": "Healthcare",
+    "status": "Introduced",
+    "sponsors": [
+      "Deann Vaught"
+    ],
+    "last_action_date": "2026-12-07",
+    "what_it_does": "This bill requires health benefit plans to provide coverage for cooling systems used in connection with cancer chemotherapy treatment. It mandates that insurance providers include these specific medical devices under their coverage terms.",
+    "supporters_argue": "Proponents may argue that scalp cooling and similar systems help patients maintain hair retention during chemotherapy, which can improve their quality of life and emotional well-being. They might also suggest that insurance coverage makes these supportive treatments more accessible to individuals undergoing cancer therapy.",
+    "critics_argue": "Opponents or cautious observers might argue that mandated coverage requirements can increase overall health insurance premiums for employers and individuals. They may also express concern over legislative mandates dictating specific clinical treatments and coverage details.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1017&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "fc966191803dcf77ced6f369449e9177"
+  },
+  {
+    "bill_id": "HB1018",
+    "title": "To Prohibit A School From Serving Or Selling Ultra-processed Food On The School Campus During The Normal School Day.",
+    "category": "Education",
+    "status": "Introduced",
+    "sponsors": [
+      "Deann Vaught"
+    ],
+    "last_action_date": "2026-12-07",
+    "what_it_does": "This bill prohibits schools from serving or selling ultra-processed food on campus during the normal school day. The restriction applies to all school meal programs and campus sales while school is in session.",
+    "supporters_argue": "Proponents may argue that limiting ultra-processed foods improves student nutrition, supports long-term health, and fosters better focus and learning outcomes in the classroom.",
+    "critics_argue": "Opponents or cautious observers may argue that restrictions could increase food costs for school districts, complicate meal planning, and limit food choices that students prefer.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1018&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "f44134e1709162557298cbfecd4725d3"
+  },
+  {
+    "bill_id": "HB1019",
+    "title": "To Create A Sales And Use Tax Exemption For Certain Purchases Related To Fencing Materials, Tractor Parts And Services, Grain Bin Elevator Parts And Services, And Forestry Equipment And Machinery Parts And Services.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Deann Vaught"
+    ],
+    "last_action_date": "2026-12-07",
+    "what_it_does": "The bill creates a sales and use tax exemption for certain purchases related to fencing materials, tractor parts and services, grain bin elevator parts and services, and forestry equipment and machinery parts and services. It modifies the application of state sales and use taxes for specific agricultural and forestry-related supplies and maintenance.",
+    "supporters_argue": "Proponents suggest that exempting these essential materials and services from sales tax lowers operational costs for farmers, ranchers, and forestry businesses. This reduction in expenses can help support local agricultural economies and encourage continued investment in necessary equipment.",
+    "critics_argue": "Opponents may argue that broad tax exemptions reduce state revenue needed for public services and infrastructure. Additionally, critics often contend that targeted tax relief can complicate the tax code and disproportionately benefit specific industries over others.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1019&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "ec6f79a4423e1e427b5970348ce19611"
+  },
+  {
+    "bill_id": "HB1020",
+    "title": "To Create Sales And Use Tax Exemptions Related To Agriculture; And To Create A Sales And Use Tax Exemption For Certain Purchases Related To Fencing Materials.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Deann Vaught"
+    ],
+    "last_action_date": "2026-12-07",
+    "what_it_does": "This bill creates sales and use tax exemptions related to agriculture. Specifically, it establishes a sales and use tax exemption for certain purchases of fencing materials.",
+    "supporters_argue": "Proponents may argue that the measure reduces tax burdens on agricultural operations and lowers the cost of essential farming and ranching supplies like fencing materials.",
+    "critics_argue": "Opponents might raise concerns regarding potential reductions in state and local tax revenue resulting from the new exemptions.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1020&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "b63e2c65e5cdedd2fff3df9c97c9b6ea"
+  },
+  {
     "bill_id": "SB10",
     "title": "To Direct The Sale Of The Franklin County Property Purchased By The State For The Future Site Of A Correctional Facility.",
     "category": "Business & Law",
