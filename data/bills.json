@@ -289,6 +289,23 @@
     "change_hash": "b63e2c65e5cdedd2fff3df9c97c9b6ea"
   },
   {
+    "bill_id": "HB1021",
+    "title": "To Create The Arkansas Military Skills Credentialing Act.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Stetson Painter"
+    ],
+    "last_action_date": "2026-12-08",
+    "what_it_does": "The bill creates the Arkansas Military Skills Credentialing Act. It aims to facilitate the transition of military personnel into civilian employment by recognizing their military skills and credentials.",
+    "supporters_argue": "Proponents suggest that recognizing military training can help veterans transition into civilian careers more efficiently. This approach may also help address workforce shortages in credentialed professions.",
+    "critics_argue": "Potential concerns include ensuring that military training standards appropriately align with existing state licensing and credentialing requirements. Balancing streamlined processes with public safety and competency standards can also present a challenge.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1021&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "2116dcf0ca06995ade689aad11e9354a"
+  },
+  {
     "bill_id": "SB10",
     "title": "To Direct The Sale Of The Franklin County Property Purchased By The State For The Future Site Of A Correctional Facility.",
     "category": "Business & Law",
