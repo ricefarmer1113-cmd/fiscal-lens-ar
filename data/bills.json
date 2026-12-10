@@ -306,6 +306,23 @@
     "change_hash": "2116dcf0ca06995ade689aad11e9354a"
   },
   {
+    "bill_id": "HB1022",
+    "title": "To Amend The Law Concerning Property Taxes; To Exempt Certain Property From Taxation; And To Exempt The Homestead Of Persons Aged Sixty-five Or Older From Property Tax In Certain Circumstances.",
+    "category": "Taxes & Economy",
+    "status": "Introduced",
+    "sponsors": [
+      "Trey Steimel"
+    ],
+    "last_action_date": "2026-12-09",
+    "what_it_does": "This bill amends the law concerning property taxes to exempt certain property from taxation. Specifically, it provides for the exemption of the homestead of persons aged sixty-five or older under certain circumstances.",
+    "supporters_argue": "Proponents generally argue that such exemptions provide necessary financial relief for older residents on fixed incomes, helping them retain their homes. Supporters may also contend that easing property tax burdens allows seniors to allocate more resources toward essential needs like healthcare and daily living expenses.",
+    "critics_argue": "Opponents often raise concerns that homestead exemptions reduce vital revenue for local governments and school districts that rely on property taxes to fund public services. Critics may also argue that shifting the tax burden to other property owners creates inequities within the tax system.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1022&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "2bcab9cc63709753f2f740813553721d"
+  },
+  {
     "bill_id": "SB10",
     "title": "To Direct The Sale Of The Franklin County Property Purchased By The State For The Future Site Of A Correctional Facility.",
     "category": "Business & Law",
