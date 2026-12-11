@@ -277,16 +277,17 @@
     "category": "Taxes & Economy",
     "status": "Introduced",
     "sponsors": [
-      "Deann Vaught"
+      "Deann Vaught",
+      "Stetson Painter"
     ],
     "last_action_date": "2026-12-07",
     "what_it_does": "This bill creates sales and use tax exemptions related to agriculture. Specifically, it establishes a sales and use tax exemption for certain purchases of fencing materials.",
-    "supporters_argue": "Proponents may argue that the measure reduces tax burdens on agricultural operations and lowers the cost of essential farming and ranching supplies like fencing materials.",
-    "critics_argue": "Opponents might raise concerns regarding potential reductions in state and local tax revenue resulting from the new exemptions.",
+    "supporters_argue": "Proponents may argue that the measure reduces operational costs for farmers and ranchers by lowering the tax burden on essential agricultural supplies and infrastructure.",
+    "critics_argue": "Opponents or fiscal cautious groups might contend that broad tax exemptions reduce state revenue collections, which could impact funding for public services and programs.",
     "fiscal_note": "No fiscal note filed",
     "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1020&chamber=House&ddBienniumSession=2027%2F2027R",
     "calculator_id": null,
-    "change_hash": "b63e2c65e5cdedd2fff3df9c97c9b6ea"
+    "change_hash": "a8db1a0d81446e108233cc2c09671e7d"
   },
   {
     "bill_id": "HB1021",
@@ -321,6 +322,23 @@
     "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1022&chamber=House&ddBienniumSession=2027%2F2027R",
     "calculator_id": null,
     "change_hash": "2bcab9cc63709753f2f740813553721d"
+  },
+  {
+    "bill_id": "HB1023",
+    "title": "To Require Secure Storage At The State Capitol Building And Multi-agency Complex Building For Persons Prohibited From Carrying A Firearm Into Those Buildings.",
+    "category": "Business & Law",
+    "status": "Introduced",
+    "sponsors": [
+      "Charlene Fite"
+    ],
+    "last_action_date": "2026-12-10",
+    "what_it_does": "This bill requires the establishment of secure storage options at the State Capitol Building and the multi-agency complex building. It is intended for individuals who are prohibited from carrying a firearm into those specific state buildings.",
+    "supporters_argue": "Proponents may argue that providing secure storage helps protect citizens' rights while maintaining necessary security measures at state facilities. Such provisions can ensure that individuals can safely store firearms before entering restricted public buildings.",
+    "critics_argue": "Opponents might raise concerns regarding the administrative and financial costs associated with managing secure storage facilities for weapons. Questions could also be raised about potential security risks and liabilities involved in storing firearms on state property.",
+    "fiscal_note": "No fiscal note filed",
+    "official_url": "https://arkleg.state.ar.us/Bills/Detail?id=hb1023&chamber=House&ddBienniumSession=2027%2F2027R",
+    "calculator_id": null,
+    "change_hash": "eb0f00bdff5d4f47cf68b98dbfdac143"
   },
   {
     "bill_id": "SB10",
